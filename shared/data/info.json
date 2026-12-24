@@ -1,0 +1,220 @@
+{
+  "longitude": 73.0323481,
+  "input_id": "6a1218be-2337-465a-b9ed-01fe718fdbc4",
+  "link": "https://www.google.com/maps/place/Massage+and+Spa+Center+in+Islamabad/data=!4m7!3m6!1s0x38dfbfc991c2b909:0xe8d41d8a2aa6414c!8m2!3d33.6911346!4d73.0323481!16s%2Fg%2F11ts89n3sg!19sChIJCbnCkcm_3zgRTEGmKood1Og?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16777066991120171340",
+  "title": "Massage and Spa Center in Islamabad",
+  "categories": [
+    "Massage spa"
+  ],
+  "category": "Massage spa",
+  "address": "Mobile Empire Plaza, markaz, G-9 Markaz G 9 Markaz G-9, Islamabad, 44000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 305 2234222",
+  "plus_code": "M2RJ+FW Islamabad, Pakistan",
+  "review_count": 49,
+  "review_rating": 4.6,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 0,
+    "3": 2,
+    "4": 2,
+    "5": 42
+  },
+  "latitude": 33.6911346,
+  "longtitude": 73.0323481,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WggZry2HmLbpJ_ziocxxkU_9Cei4xxssu4PML9AbQIhRHqmfIQI6SaP7nlAFbsIfJJPG8gYy4BPOsUofAXa8nO2tXfzvfqBJ6PzEzqMJtBC-pA9b-RhgkHUsHl2p4Y1rqwGJNYkas7Q0wBJ=w408-h272-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbfc991c2b909:0xe8d41d8a2aa6414c",
+  "street_view_url": "",
+  "place_id": "ChIJCbnCkcm_3zgRTEGmKood1Og",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "100390009233349746014",
+    "name": "Massage and Spa Center in Islamabad (Owner)",
+    "link": "https://www.google.com/maps/contrib/100390009233349746014"
+  },
+  "complete_address": {
+    "borough": "G-9 Markaz G 9 Markaz G-9",
+    "street": "Mobile Empire Plaza, markaz",
+    "city": "Islamabad",
+    "postal_code": "44000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Hamza",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK_dKkjgqMg-URkxtDMcp4BLH9R65v07cFN2xX39r8I7q6dGg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Saba staff member she is nice and give good service",
+      "Images": null,
+      "When": "5 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwM2FuWnRhWEJGZUhkUFNscHRTblZyZUc1WVpXYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111429522754607200040/reviews?hl=en-US",
+      "posted_at_unix_micros": 1783449258089289,
+      "updated_at_unix_micros": 1783449258089289,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Saba staff member she is nice and give good service",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1783643671000000,
+      "reply_updated_at_unix_micros": 1783643671000000,
+      "published_at": "2026-07-07T18:34:18.089289Z"
+    },
+    {
+      "Name": "Tanveer Ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXwMOp8cMGwGUcox610eOBvWLot4lssFJRtxxke_ADcPQynY0I=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very good experience in affordable price and staff was also beautiful",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKcGNtVTFXazVCWkRSM2JVZHFjUzFNYldkMVMzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102503981511775099652/reviews?hl=en-US",
+      "posted_at_unix_micros": 1753867755180887,
+      "updated_at_unix_micros": 1753867755180887,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very good experience in affordable price and staff was also beautiful",
+      "text_translated": "",
+      "reply_text_original": "😘",
+      "reply_language": "en-US",
+      "reply_posted_at_unix_micros": 1773718553000000,
+      "reply_updated_at_unix_micros": 1773718553000000,
+      "published_at": "2025-07-30T09:29:15.180887Z"
+    },
+    {
+      "Name": "Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJoBNx9XHAk-mCrRqT3GP4HGrQKlL5-aE8_1GbduzBQQsMLsQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "It's good staff and good place and professional or cooperative person",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURwaThPSUp3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114620751874563860726/reviews?hl=en-US",
+      "posted_at_unix_micros": 1693284061413124,
+      "updated_at_unix_micros": 1693284288268007,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "It's good staff and good place and professional or cooperative person",
+      "text_translated": "",
+      "published_at": "2023-08-29T04:41:01.413124Z"
+    },
+    {
+      "Name": "Rahman ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKXziQiOJiwZoZw8MFIA3MkwqMrk2XrqR3IPbGG8TU1l_qAKQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Best service and good staff",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqMUwtTDZnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114392953260960692574/reviews?hl=en-US",
+      "posted_at_unix_micros": 1714433872814689,
+      "updated_at_unix_micros": 1714433872814689,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Best service and good staff",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1784000527000000,
+      "reply_updated_at_unix_micros": 1784000527000000,
+      "published_at": "2024-04-29T23:37:52.814689Z"
+    },
+    {
+      "Name": "Muhammed Usman",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKJKi7Pnae40iZg0-8gZpaaTwYFRVrZW5FaIu00IPIWr-ie5Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very good staff, neat and clean room. This is one of the best massage and spa center in Islamabad. Loved it!",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paaFZFNHplWHBDVm5ORlJsVmxhbXRCYnpCT1ZXYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100206772146123498698/reviews?hl=en-US",
+      "posted_at_unix_micros": 1753688617455512,
+      "updated_at_unix_micros": 1753688617455512,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very good staff, neat and clean room. This is one of the best massage and spa center in Islamabad. Loved it!",
+      "text_translated": "",
+      "reply_text_original": "Thank you very much for giving a good review about our massage center,",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1775585182000000,
+      "reply_updated_at_unix_micros": 1775585182000000,
+      "published_at": "2025-07-28T07:43:37.455512Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
